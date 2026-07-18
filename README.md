@@ -51,10 +51,10 @@ Both notebooks follow the same CRISP-DM-style structure:
    - LSTM network (Keras/TensorFlow)
 5. **Evaluation** — accuracy, F1-score, precision, recall, confusion matrices, and training/validation accuracy & loss curves for each model.
 
-| File | Task | Output classes |
-|---|---|---|
-| `Experiment_one.ipynb` | Multi-class emotion classification | 4 (angry, happy, sad, neutral) |
-| `Experiment_two.ipynb` | Binary satisfaction classification | 2 (satisfied, unsatisfied) |
+| Task | Output classes |
+|---|---|
+| Multi-class emotion classification | 4 (angry, happy, sad, neutral) |
+| Binary satisfaction classification | 2 (satisfied, unsatisfied) |
 
 ## Usage Instructions
 
